@@ -1,6 +1,6 @@
 [package]
 name = "python-rs"
-version = "0.1.2"
+version = "0.2.0"
 edition = "2024"
 description = "A stackless Python 3 interpreter written in Rust — academic/hobby AI-assisted port of CPython. Pre-release; not usable yet."
 license = "MIT OR Apache-2.0"
